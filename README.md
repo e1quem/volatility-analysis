@@ -1,4 +1,4 @@
-# VolatilityAnalysis
+# Volatility analysis
 This project uses traditional financial volatility models (GARCH, HAR-RV, Rogers-Satchell, Ornstein-Uhlenbeck process) to measure realized volatility and forecast price intervals in a sandbox environment: Polymarket's Politics and Sports markets.
 
 ## Table of contents
